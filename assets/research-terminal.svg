@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 265" width="1200" height="265" role="img" aria-label="PasanRS Forensic System Terminal">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="100%" stop-color="#0B1221"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    .cur { animation: blink 1s step-end infinite; }
+  </style>
+
+  <rect width="1200" height="265" rx="14" fill="url(#termBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Title Bar -->
+  <rect width="1200" height="34" rx="14" fill="#0F172A"/>
+  <rect y="20" width="1200" height="14" fill="#0F172A"/>
+  <circle cx="22" cy="17" r="6" fill="#FF5F56"/>
+  <circle cx="42" cy="17" r="6" fill="#FFBD2E"/>
+  <circle cx="62" cy="17" r="6" fill="#27C93F"/>
+  <text x="600" y="21" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">
+    pasan@raksha-melbourne:~ — zsh (MSc Cybersecurity • Sovereign AI • Frame Theory)
+  </text>
+
+  <!-- Terminal Output -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5">
+    <text x="26" y="66"><tspan fill="#22C55E">pasan@raksha</tspan><tspan fill="#94A3B8">:</tspan><tspan fill="#38BDF8">~</tspan><tspan fill="#94A3B8">$ </tspan><tspan fill="#F8FAFC">cat identity.yaml</tspan></text>
+
+    <text x="26" y="96"><tspan fill="#00F5FF">name:        </tspan><tspan fill="#E2E8F0">Pasan Rathsara Senanayake</tspan></text>
+    <text x="26" y="120"><tspan fill="#00F5FF">origin:      </tspan><tspan fill="#E2E8F0">Sri Lanka 🇱🇰  →  Based in Melbourne, Australia 🇦🇺</tspan></text>
+    <text x="26" y="144"><tspan fill="#00F5FF">degree:      </tspan><tspan fill="#E2E8F0">MSc in Cybersecurity  (Offensive / Defensive Systems &amp; Hardening)</tspan></text>
+    <text x="26" y="168"><tspan fill="#00F5FF">flagship_os: </tspan><tspan fill="#22C55E">Raksha Mobile OS</tspan><tspan fill="#94A3B8"> — Android 17 + Local Qwen3.5-4B + OpenClaw + Offline Kali NetHunter</tspan></text>
+    <text x="26" y="192"><tspan fill="#00F5FF">research:    </tspan><tspan fill="#F59E0B">Zenodo DOI 10.5281/zenodo.19489181</tspan><tspan fill="#94A3B8"> — The Frame Theory of Temporal Perception (2026)</tspan></text>
+    <text x="26" y="216"><tspan fill="#00F5FF">books_audio: </tspan><tspan fill="#E2E8F0">The Final Law (ElevenReader) • S.I.T.:A • හෙළ Podcast • @PasanMusic (Psy-Trance)</tspan></text>
+
+    <text x="26" y="246"><tspan fill="#22C55E">pasan@raksha</tspan><tspan fill="#94A3B8">:</tspan><tspan fill="#38BDF8">~</tspan><tspan fill="#94A3B8">$ </tspan><tspan fill="#00F5FF" class="cur">█</tspan></text>
+  </g>
+</svg>
