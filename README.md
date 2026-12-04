@@ -8,6 +8,7 @@
 
 <p>
   <a href="https://github.com/PasanRS/Raksha-Mobile-OS"><img src="https://img.shields.io/badge/Raksha_Mobile_OS-Android_17_AI-00F5FF?style=for-the-badge&logo=android&logoColor=030712" alt="Raksha Mobile OS"/></a>
+  <a href="https://github.com/PasanRS/Sentry-V2"><img src="https://img.shields.io/badge/Sentry_V2-Linux_Watchdog-FF3355?style=for-the-badge&logo=linux&logoColor=white" alt="Sentry V2"/></a>
   <a href="https://doi.org/10.5281/zenodo.19489181"><img src="https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.19489181-F59E0B?style=for-the-badge&logo=zenodo&logoColor=030712" alt="Zenodo Publication"/></a>
   <a href="https://www.youtube.com/@PasanMusic"><img src="https://img.shields.io/badge/YouTube-%40PasanMusic-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="PasanMusic YouTube"/></a>
   <a href="https://www.youtube.com/@PasanSenanayake"><img src="https://img.shields.io/badge/YouTube-Pasan_Senanayake-FF3355?style=for-the-badge&logo=youtube&logoColor=white" alt="Pasan Senanayake YouTube"/></a>
@@ -37,7 +38,7 @@
 | Project | Domain | Description |
 |---|---|---|
 | ⚡ **[Raksha Mobile OS](https://github.com/PasanRS/Raksha-Mobile-OS)** | `Android 17` • `Edge AI` • `Offensive Sec` | Sovereign Android 17 OS dual-booting zero-wipe beside stock Samsung One UI 9 via OneOS `v0.5.49` — featuring on-device **Qwen3.5-4B** (`llama.cpp`, 54.3 tok/s on S26 Ultra), **OpenClaw** (`127.0.0.1:18789`), **Full Offline Kali NetHunter**, and **Dolphy v2.7** (NFC/BLE/IR). |
-| 🜂 **[Sentry Hardening](https://github.com/PasanRS/sentry-hardening)** | `Linux` • `Blue Team` • `Real-Time` | Automated Linux hardening and real-time threat monitoring suite built for resilient infrastructure defense. |
+| 🛡️ **[Sentry V2](https://github.com/PasanRS/Sentry-V2)** | `Linux` • `Blue Team` • `nftables` | Multi-distro Linux hardening & 24/7 watchdog (`APT`, `Pacman`, `DNF`, `Zypper`, `APK`, `XBPS`) — atomic `nftables` **5-second auto-restore** on unauthorized firewall drift, pre-install VPN/DNS audit + Cloudflare DoT, proximity & Bluetooth stealth lockdown, **23-CVE classic + 2026 kernel scanner**, and dual-engine TUI. |
 | 🔐 **[Encryption Software](https://github.com/PasanRS/Encryption-Software)** & **[CSRF / OAuth Labs](https://github.com/PasanRS?tab=repositories)** | `AppSec` • `Cryptography` | Hands-on cryptographic implementations, OAuth 2.0 flows, and web exploitation/defense reference labs. |
 | 🧩 **[KernelSU LKM (sm8550)](https://github.com/PasanRS/KernelSU_LKM-for-sm8550)** | `Android Kernel` • `ARM64` | Custom KernelSU loadable kernel modules targeting Snapdragon `sm8550` flagship hardware. |
 
