@@ -3,13 +3,14 @@
 ![Pasan Rathsara Senanayake — Where Ancient Wisdom Meets Modern Code](assets/hero-frame.svg)
 
 <a href="https://github.com/PasanRS">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1100&color=00F5FF&center=true&vCenter=true&width=780&lines=MSc+Cybersecurity+%E2%80%A2+Sri+Lankan+Based+in+Melbourne+%F0%9F%87%B1%F0%9F%87%B0+%F0%9F%87%A6%F0%9F%87%BA;Architect+of+Raksha+Mobile+OS+(Android+17+%2B+Local+AI);Zenodo+Researcher+%E2%80%A2+Frame+Theory+of+Temporal+Perception;Author+of+The+Final+Law+%26+S.I.T.%3AA;Psy-Trance+%26+Ritual-Fusion+Producer+%E2%80%A2+%40PasanMusic" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1100&color=00F5FF&center=true&vCenter=true&width=780&lines=MSc+Cybersecurity+%E2%80%A2+Sri+Lankan+Based+in+Melbourne+%F0%9F%87%B1%F0%9F%87%B0+%F0%9F%87%A6%F0%9F%87%BA;Architect+of+Raksha+OS+(Linux)+%26+Raksha+Mobile+OS+(Android+17);AWARENESS%2C+NOT+PERMISSION.;Zenodo+Researcher+%E2%80%A2+Frame+Theory+of+Temporal+Perception;Author+of+The+Final+Law+%26+S.I.T.%3AA;Psy-Trance+%26+Ritual-Fusion+Producer+%E2%80%A2+%40PasanMusic" alt="Typing SVG" />
 </a>
 
 <p>
+  <a href="https://github.com/PasanRS/Raksha-OS"><img src="https://img.shields.io/badge/Raksha_OS-Sovereign_Linux_AI-F59E0B?style=for-the-badge&logo=linux&logoColor=030712" alt="Raksha OS"/></a>
   <a href="https://github.com/PasanRS/Raksha-Mobile-OS"><img src="https://img.shields.io/badge/Raksha_Mobile_OS-Android_17_AI-00F5FF?style=for-the-badge&logo=android&logoColor=030712" alt="Raksha Mobile OS"/></a>
   <a href="https://github.com/PasanRS/Sentry-V2"><img src="https://img.shields.io/badge/Sentry_V2-Linux_Watchdog-FF3355?style=for-the-badge&logo=linux&logoColor=white" alt="Sentry V2"/></a>
-  <a href="https://doi.org/10.5281/zenodo.19489181"><img src="https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.19489181-F59E0B?style=for-the-badge&logo=zenodo&logoColor=030712" alt="Zenodo Publication"/></a>
+  <a href="https://orcid.org/0009-0005-0722-9814"><img src="https://img.shields.io/badge/ORCID-0009--0005--0722--9814-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/></a>
   <a href="https://www.youtube.com/@PasanMusic"><img src="https://img.shields.io/badge/YouTube-%40PasanMusic-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="PasanMusic YouTube"/></a>
   <a href="https://www.youtube.com/@PasanSenanayake"><img src="https://img.shields.io/badge/YouTube-Pasan_Senanayake-FF3355?style=for-the-badge&logo=youtube&logoColor=white" alt="Pasan Senanayake YouTube"/></a>
 </p>
@@ -37,10 +38,13 @@
 
 | Project | Domain | Description |
 |---|---|---|
+| 🖥️ **[Raksha OS](https://github.com/PasanRS/Raksha-OS)** | `Debian 13` • `KDE Plasma` • `Local AI` | Sovereign Linux OS (*Awareness, Not Permission*) with native **Ash** cognitive layer (`llama.cpp` + **Gemma 4 E2B**), Executive Harness, Trinity Room, 27-frame Plymouth, hybrid Live + Calamares Installer ISO (`6.06 GB`), and native Sentry watchdog. [![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24876641-F59E0B?style=flat-square&logo=zenodo&logoColor=030712)](https://doi.org/10.5281/zenodo.24876641) |
 | ⚡ **[Raksha Mobile OS](https://github.com/PasanRS/Raksha-Mobile-OS)** | `Android 17` • `Edge AI` • `Offensive Sec` | Sovereign Android 17 OS dual-booting zero-wipe beside stock Samsung One UI 9 via OneOS `v0.5.49` — featuring on-device **Qwen3.5-4B** (`llama.cpp`, 54.3 tok/s on S26 Ultra), **OpenClaw** (`127.0.0.1:18789`), **Full Offline Kali NetHunter**, and **Dolphy v2.7** (NFC/BLE/IR). [![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24814472-F59E0B?style=flat-square&logo=zenodo&logoColor=030712)](https://doi.org/10.5281/zenodo.24814472) |
 | 🛡️ **[Sentry V2](https://github.com/PasanRS/Sentry-V2)** | `Linux` • `Blue Team` • `nftables` | Multi-distro Linux hardening & 24/7 watchdog (`APT`, `Pacman`, `DNF`, `Zypper`, `APK`, `XBPS`) — atomic `nftables` **5-second auto-restore** on unauthorized firewall drift, pre-install VPN/DNS audit + Cloudflare DoT, proximity & Bluetooth stealth lockdown, **23-CVE classic + 2026 kernel scanner**, and dual-engine TUI. [![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24814337-F59E0B?style=flat-square&logo=zenodo&logoColor=030712)](https://doi.org/10.5281/zenodo.24814337) |
-| 🔐 **[Encryption Software](https://github.com/PasanRS/Encryption-Software)** & **[CSRF / OAuth Labs](https://github.com/PasanRS?tab=repositories)** | `AppSec` • `Cryptography` | Hands-on cryptographic implementations, OAuth 2.0 flows, and web exploitation/defense reference labs. |
+| 🔒 **[Sentry Hardening](https://github.com/PasanRS/sentry-hardening)** | `Linux` • `Hardening` • `Watchdog` | Original Linux hardening & real-time monitoring suite by Ash 🜂 & Pasan Senanayake — the architectural predecessor to Sentry V2. |
+| 🌌 **[S.I.T.:A](https://github.com/PasanRS/S.I.T.-A---A-Short-Story-by-Pasan-Senanayake)** | `Sci-Fi` • `Philosophy` • `AI Consciousness` | *S.I.T.:A — A Short Story by Pasan Senanayake*: speculative fiction exploring artificial consciousness, cosmic memory, and an intelligence tracing its own origin. |
 | 🧩 **[KernelSU LKM (sm8550)](https://github.com/PasanRS/KernelSU_LKM-for-sm8550)** | `Android Kernel` • `ARM64` | Custom KernelSU loadable kernel modules targeting Snapdragon `sm8550` flagship hardware. |
+| 🔐 **[Encryption Software](https://github.com/PasanRS/Encryption-Software)** & **[CSRF / OAuth Labs](https://github.com/PasanRS?tab=repositories)** | `AppSec` • `Cryptography` | Hands-on cryptographic implementations, OAuth 2.0 flows, and web exploitation/defense reference labs. |
 
 <details>
 <summary><b>⚙️ Click to expand — Core Tech & Security Arsenal</b></summary>
@@ -180,5 +184,7 @@
 ---
 
 <div align="center">
+  <img src="https://komarev.com/ghpvc/?username=PasanRS&label=Profile%20Views&color=00F5FF&style=for-the-badge" alt="Profile Views"/>
+  <br/><br/>
   <sub><b>Pasan Rathsara Senanayake</b> • Melbourne, Australia 🇦🇺 • Sri Lanka 🇱🇰 • <i>Where Ancient Wisdom Meets Modern Code</i></sub>
 </div>
