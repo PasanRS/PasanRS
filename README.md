@@ -106,6 +106,12 @@
   <img src="assets/sound-deck.svg" alt="PasanMusic Sonic Deck — Click to Play" />
 </a>
 
+<br/><br/>
+
+<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=htfcwudjx2whexj6w5gnw8y7q&redirect=true">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=htfcwudjx2whexj6w5gnw8y7q&cover_image=true&theme=spotify-embed&show_offline=false&background_color=1c71d8&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=53b14f&bar_color_cover=true" alt="Spotify Now Playing — PasanRS"/>
+</a>
+
 </div>
 
 <br/>
@@ -148,15 +154,12 @@
 </div>
 
 <details>
-<summary><b>🎙️ More Music &amp; Live Spotify "Now Playing" Setup</b></summary>
+<summary><b>🎙️ More Music, Podcast &amp; Streaming Links</b></summary>
 
 - **Spotify Single — *Sa-Ravana-Bhava***: [Listen on Spotify](https://open.spotify.com/track/0qqk2ToURqlqCpHSK0EQrE)
 - **Apple Music — *රාවණා ලංකාපුරය රාජා***: [Listen on Apple Music](https://music.apple.com/us/album/%E0%B6%BB-%E0%B7%80%E0%B6%AB-%E0%B6%BD-%E0%B6%9A-%E0%B6%B4-%E0%B6%BB%E0%B6%BA-%E0%B6%BB%E0%B6%A2-single/1791873147)
 - **හෙළ Podcast — *Where Ancient Wisdom Meets Modern Code***: [Follow on Spotify](https://open.spotify.com/show/4uay4jg1VxxAMmObxd5sCH)
 - **YouTube Channels**: [@PasanMusic](https://www.youtube.com/@PasanMusic) • [@PasanSenanayake](https://www.youtube.com/@PasanSenanayake)
-
-> **Optional Real-Time Spotify "Now Playing" Widget** *(from `beautify-github-profile`)*:
-> Authorize [spotify-github-profile](https://github.com/kittinan/spotify-github-profile) once and drop your generated `uid` link right below `assets/sound-deck.svg` to show whatever track you're currently spinning live on Spotify!
 
 </details>
 
